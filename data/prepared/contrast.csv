@@ -1,0 +1,201 @@
+sid,pair,sentence,label,negated,adjective
+cp001p,cp001,the acting was good,1,False,good
+cp001n,cp001,the acting was not good,0,True,good
+cp002p,cp002,the acting was funny,1,False,funny
+cp002n,cp002,the acting was not funny,0,True,funny
+cp003p,cp003,the acting was clever,1,False,clever
+cp003n,cp003,the acting was not clever,0,True,clever
+cp004p,cp004,the acting was moving,1,False,moving
+cp004n,cp004,the acting was not moving,0,True,moving
+cp005p,cp005,the acting was entertaining,1,False,entertaining
+cp005n,cp005,the acting was not entertaining,0,True,entertaining
+cp006p,cp006,the acting was bad,0,False,bad
+cp006n,cp006,the acting was not bad,1,True,bad
+cp007p,cp007,the acting was boring,0,False,boring
+cp007n,cp007,the acting was not boring,1,True,boring
+cp008p,cp008,the acting was dull,0,False,dull
+cp008n,cp008,the acting was not dull,1,True,dull
+cp009p,cp009,the acting was predictable,0,False,predictable
+cp009n,cp009,the acting was not predictable,1,True,predictable
+cp010p,cp010,the acting was tedious,0,False,tedious
+cp010n,cp010,the acting was not tedious,1,True,tedious
+cp011p,cp011,the plot was good,1,False,good
+cp011n,cp011,the plot was not good,0,True,good
+cp012p,cp012,the plot was funny,1,False,funny
+cp012n,cp012,the plot was not funny,0,True,funny
+cp013p,cp013,the plot was clever,1,False,clever
+cp013n,cp013,the plot was not clever,0,True,clever
+cp014p,cp014,the plot was moving,1,False,moving
+cp014n,cp014,the plot was not moving,0,True,moving
+cp015p,cp015,the plot was entertaining,1,False,entertaining
+cp015n,cp015,the plot was not entertaining,0,True,entertaining
+cp016p,cp016,the plot was bad,0,False,bad
+cp016n,cp016,the plot was not bad,1,True,bad
+cp017p,cp017,the plot was boring,0,False,boring
+cp017n,cp017,the plot was not boring,1,True,boring
+cp018p,cp018,the plot was dull,0,False,dull
+cp018n,cp018,the plot was not dull,1,True,dull
+cp019p,cp019,the plot was predictable,0,False,predictable
+cp019n,cp019,the plot was not predictable,1,True,predictable
+cp020p,cp020,the plot was tedious,0,False,tedious
+cp020n,cp020,the plot was not tedious,1,True,tedious
+cp021p,cp021,the script was good,1,False,good
+cp021n,cp021,the script was not good,0,True,good
+cp022p,cp022,the script was funny,1,False,funny
+cp022n,cp022,the script was not funny,0,True,funny
+cp023p,cp023,the script was clever,1,False,clever
+cp023n,cp023,the script was not clever,0,True,clever
+cp024p,cp024,the script was moving,1,False,moving
+cp024n,cp024,the script was not moving,0,True,moving
+cp025p,cp025,the script was entertaining,1,False,entertaining
+cp025n,cp025,the script was not entertaining,0,True,entertaining
+cp026p,cp026,the script was bad,0,False,bad
+cp026n,cp026,the script was not bad,1,True,bad
+cp027p,cp027,the script was boring,0,False,boring
+cp027n,cp027,the script was not boring,1,True,boring
+cp028p,cp028,the script was dull,0,False,dull
+cp028n,cp028,the script was not dull,1,True,dull
+cp029p,cp029,the script was predictable,0,False,predictable
+cp029n,cp029,the script was not predictable,1,True,predictable
+cp030p,cp030,the script was tedious,0,False,tedious
+cp030n,cp030,the script was not tedious,1,True,tedious
+cp031p,cp031,the ending was good,1,False,good
+cp031n,cp031,the ending was not good,0,True,good
+cp032p,cp032,the ending was funny,1,False,funny
+cp032n,cp032,the ending was not funny,0,True,funny
+cp033p,cp033,the ending was clever,1,False,clever
+cp033n,cp033,the ending was not clever,0,True,clever
+cp034p,cp034,the ending was moving,1,False,moving
+cp034n,cp034,the ending was not moving,0,True,moving
+cp035p,cp035,the ending was entertaining,1,False,entertaining
+cp035n,cp035,the ending was not entertaining,0,True,entertaining
+cp036p,cp036,the ending was bad,0,False,bad
+cp036n,cp036,the ending was not bad,1,True,bad
+cp037p,cp037,the ending was boring,0,False,boring
+cp037n,cp037,the ending was not boring,1,True,boring
+cp038p,cp038,the ending was dull,0,False,dull
+cp038n,cp038,the ending was not dull,1,True,dull
+cp039p,cp039,the ending was predictable,0,False,predictable
+cp039n,cp039,the ending was not predictable,1,True,predictable
+cp040p,cp040,the ending was tedious,0,False,tedious
+cp040n,cp040,the ending was not tedious,1,True,tedious
+cp041p,cp041,the dialogue was good,1,False,good
+cp041n,cp041,the dialogue was not good,0,True,good
+cp042p,cp042,the dialogue was funny,1,False,funny
+cp042n,cp042,the dialogue was not funny,0,True,funny
+cp043p,cp043,the dialogue was clever,1,False,clever
+cp043n,cp043,the dialogue was not clever,0,True,clever
+cp044p,cp044,the dialogue was moving,1,False,moving
+cp044n,cp044,the dialogue was not moving,0,True,moving
+cp045p,cp045,the dialogue was entertaining,1,False,entertaining
+cp045n,cp045,the dialogue was not entertaining,0,True,entertaining
+cp046p,cp046,the dialogue was bad,0,False,bad
+cp046n,cp046,the dialogue was not bad,1,True,bad
+cp047p,cp047,the dialogue was boring,0,False,boring
+cp047n,cp047,the dialogue was not boring,1,True,boring
+cp048p,cp048,the dialogue was dull,0,False,dull
+cp048n,cp048,the dialogue was not dull,1,True,dull
+cp049p,cp049,the dialogue was predictable,0,False,predictable
+cp049n,cp049,the dialogue was not predictable,1,True,predictable
+cp050p,cp050,the dialogue was tedious,0,False,tedious
+cp050n,cp050,the dialogue was not tedious,1,True,tedious
+cp051p,cp051,the story was good,1,False,good
+cp051n,cp051,the story was not good,0,True,good
+cp052p,cp052,the story was funny,1,False,funny
+cp052n,cp052,the story was not funny,0,True,funny
+cp053p,cp053,the story was clever,1,False,clever
+cp053n,cp053,the story was not clever,0,True,clever
+cp054p,cp054,the story was moving,1,False,moving
+cp054n,cp054,the story was not moving,0,True,moving
+cp055p,cp055,the story was entertaining,1,False,entertaining
+cp055n,cp055,the story was not entertaining,0,True,entertaining
+cp056p,cp056,the story was bad,0,False,bad
+cp056n,cp056,the story was not bad,1,True,bad
+cp057p,cp057,the story was boring,0,False,boring
+cp057n,cp057,the story was not boring,1,True,boring
+cp058p,cp058,the story was dull,0,False,dull
+cp058n,cp058,the story was not dull,1,True,dull
+cp059p,cp059,the story was predictable,0,False,predictable
+cp059n,cp059,the story was not predictable,1,True,predictable
+cp060p,cp060,the story was tedious,0,False,tedious
+cp060n,cp060,the story was not tedious,1,True,tedious
+cp061p,cp061,the direction was good,1,False,good
+cp061n,cp061,the direction was not good,0,True,good
+cp062p,cp062,the direction was funny,1,False,funny
+cp062n,cp062,the direction was not funny,0,True,funny
+cp063p,cp063,the direction was clever,1,False,clever
+cp063n,cp063,the direction was not clever,0,True,clever
+cp064p,cp064,the direction was moving,1,False,moving
+cp064n,cp064,the direction was not moving,0,True,moving
+cp065p,cp065,the direction was entertaining,1,False,entertaining
+cp065n,cp065,the direction was not entertaining,0,True,entertaining
+cp066p,cp066,the direction was bad,0,False,bad
+cp066n,cp066,the direction was not bad,1,True,bad
+cp067p,cp067,the direction was boring,0,False,boring
+cp067n,cp067,the direction was not boring,1,True,boring
+cp068p,cp068,the direction was dull,0,False,dull
+cp068n,cp068,the direction was not dull,1,True,dull
+cp069p,cp069,the direction was predictable,0,False,predictable
+cp069n,cp069,the direction was not predictable,1,True,predictable
+cp070p,cp070,the direction was tedious,0,False,tedious
+cp070n,cp070,the direction was not tedious,1,True,tedious
+cp071p,cp071,the soundtrack was good,1,False,good
+cp071n,cp071,the soundtrack was not good,0,True,good
+cp072p,cp072,the soundtrack was funny,1,False,funny
+cp072n,cp072,the soundtrack was not funny,0,True,funny
+cp073p,cp073,the soundtrack was clever,1,False,clever
+cp073n,cp073,the soundtrack was not clever,0,True,clever
+cp074p,cp074,the soundtrack was moving,1,False,moving
+cp074n,cp074,the soundtrack was not moving,0,True,moving
+cp075p,cp075,the soundtrack was entertaining,1,False,entertaining
+cp075n,cp075,the soundtrack was not entertaining,0,True,entertaining
+cp076p,cp076,the soundtrack was bad,0,False,bad
+cp076n,cp076,the soundtrack was not bad,1,True,bad
+cp077p,cp077,the soundtrack was boring,0,False,boring
+cp077n,cp077,the soundtrack was not boring,1,True,boring
+cp078p,cp078,the soundtrack was dull,0,False,dull
+cp078n,cp078,the soundtrack was not dull,1,True,dull
+cp079p,cp079,the soundtrack was predictable,0,False,predictable
+cp079n,cp079,the soundtrack was not predictable,1,True,predictable
+cp080p,cp080,the soundtrack was tedious,0,False,tedious
+cp080n,cp080,the soundtrack was not tedious,1,True,tedious
+cp081p,cp081,this movie is good,1,False,good
+cp081n,cp081,this movie is not good,0,True,good
+cp082p,cp082,this movie is funny,1,False,funny
+cp082n,cp082,this movie is not funny,0,True,funny
+cp083p,cp083,this movie is clever,1,False,clever
+cp083n,cp083,this movie is not clever,0,True,clever
+cp084p,cp084,this movie is moving,1,False,moving
+cp084n,cp084,this movie is not moving,0,True,moving
+cp085p,cp085,this movie is entertaining,1,False,entertaining
+cp085n,cp085,this movie is not entertaining,0,True,entertaining
+cp086p,cp086,this movie is bad,0,False,bad
+cp086n,cp086,this movie is not bad,1,True,bad
+cp087p,cp087,this movie is boring,0,False,boring
+cp087n,cp087,this movie is not boring,1,True,boring
+cp088p,cp088,this movie is dull,0,False,dull
+cp088n,cp088,this movie is not dull,1,True,dull
+cp089p,cp089,this movie is predictable,0,False,predictable
+cp089n,cp089,this movie is not predictable,1,True,predictable
+cp090p,cp090,this movie is tedious,0,False,tedious
+cp090n,cp090,this movie is not tedious,1,True,tedious
+cp091p,cp091,the cast was good,1,False,good
+cp091n,cp091,the cast was not good,0,True,good
+cp092p,cp092,the cast was funny,1,False,funny
+cp092n,cp092,the cast was not funny,0,True,funny
+cp093p,cp093,the cast was clever,1,False,clever
+cp093n,cp093,the cast was not clever,0,True,clever
+cp094p,cp094,the cast was moving,1,False,moving
+cp094n,cp094,the cast was not moving,0,True,moving
+cp095p,cp095,the cast was entertaining,1,False,entertaining
+cp095n,cp095,the cast was not entertaining,0,True,entertaining
+cp096p,cp096,the cast was bad,0,False,bad
+cp096n,cp096,the cast was not bad,1,True,bad
+cp097p,cp097,the cast was boring,0,False,boring
+cp097n,cp097,the cast was not boring,1,True,boring
+cp098p,cp098,the cast was dull,0,False,dull
+cp098n,cp098,the cast was not dull,1,True,dull
+cp099p,cp099,the cast was predictable,0,False,predictable
+cp099n,cp099,the cast was not predictable,1,True,predictable
+cp100p,cp100,the cast was tedious,0,False,tedious
+cp100n,cp100,the cast was not tedious,1,True,tedious

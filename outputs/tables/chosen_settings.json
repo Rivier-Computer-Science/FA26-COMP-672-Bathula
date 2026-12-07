@@ -1,0 +1,38 @@
+{
+  "uni": {
+    "model": "uni",
+    "rule": "none",
+    "C": 3,
+    "features": 13836,
+    "dev_f1": 0.7943935328435809,
+    "dev_negated_f1": 0.72493698674689,
+    "seconds": 0.18
+  },
+  "bi": {
+    "model": "bi",
+    "rule": "none",
+    "C": 3,
+    "features": 82148,
+    "dev_f1": 0.7996323529411764,
+    "dev_negated_f1": 0.7504868614112312,
+    "seconds": 0.56
+  },
+  "uni_neg": {
+    "model": "uni_neg",
+    "rule": "window3",
+    "C": 10,
+    "features": 15049,
+    "dev_f1": 0.815162538526456,
+    "dev_negated_f1": 0.7544220485396955,
+    "seconds": 0.29
+  },
+  "bi_neg": {
+    "model": "bi_neg",
+    "rule": "clause",
+    "C": 30,
+    "features": 87576,
+    "dev_f1": 0.8206442630213278,
+    "dev_negated_f1": 0.767056856187291,
+    "seconds": 1.04
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "dataset": "SST-2, Stanford Sentiment Treebank binary sentences (Socher et al., 2013)",
+  "copy": "github.com/clairett/pytorch-sentiment-classification, data/SST2",
+  "commit": "457ffd83de90a9d6d472d8ffc31bbffe40a8b236",
+  "files": {
+    "train": {
+      "url": "https://raw.githubusercontent.com/clairett/pytorch-sentiment-classification/457ffd83de90a9d6d472d8ffc31bbffe40a8b236/data/SST2/train.tsv",
+      "sha256": "ec192f833a64da08f475488a77b0d0b47db47acd0f458bd18433fc793b569920"
+    },
+    "dev": {
+      "url": "https://raw.githubusercontent.com/clairett/pytorch-sentiment-classification/457ffd83de90a9d6d472d8ffc31bbffe40a8b236/data/SST2/dev.tsv",
+      "sha256": "eddea6b39e601dd4e7a672b53cc40fdf6019fa80522f351206c24340ca5d9359"
+    },
+    "test": {
+      "url": "https://raw.githubusercontent.com/clairett/pytorch-sentiment-classification/457ffd83de90a9d6d472d8ffc31bbffe40a8b236/data/SST2/test.tsv",
+      "sha256": "831169c7e2e429d6026e1bdbb542f33b636e3e596caad9602ebc953c205928b7"
+    }
+  }
+}

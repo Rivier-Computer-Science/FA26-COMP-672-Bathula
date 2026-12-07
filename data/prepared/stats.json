@@ -1,0 +1,21 @@
+{
+  "duplicates_removed": {
+    "dev": 0,
+    "train": 4
+  },
+  "train": {
+    "sentences": 6916,
+    "positive": 3607,
+    "negated": 1476
+  },
+  "dev": {
+    "sentences": 872,
+    "positive": 444,
+    "negated": 199
+  },
+  "test": {
+    "sentences": 1821,
+    "positive": 909,
+    "negated": 373
+  }
+}
