@@ -1,0 +1,201 @@
+sid,label,pred,p_pos,sentence
+cp001p,1,0,0.3913,the acting was good
+cp001n,0,0,0.0183,the acting was not good
+cp002p,1,1,0.6975,the acting was funny
+cp002n,0,0,0.0045,the acting was not funny
+cp003p,1,0,0.1746,the acting was clever
+cp003n,0,0,0.0363,the acting was not clever
+cp004p,1,0,0.3362,the acting was moving
+cp004n,0,0,0.0516,the acting was not moving
+cp005p,1,1,0.5446,the acting was entertaining
+cp005n,0,0,0.0434,the acting was not entertaining
+cp006p,0,0,0.0003,the acting was bad
+cp006n,1,0,0.2564,the acting was not bad
+cp007p,0,0,0.0075,the acting was boring
+cp007n,1,0,0.0383,the acting was not boring
+cp008p,0,0,0.001,the acting was dull
+cp008n,1,0,0.0801,the acting was not dull
+cp009p,0,0,0.0127,the acting was predictable
+cp009n,1,0,0.1201,the acting was not predictable
+cp010p,0,0,0.0062,the acting was tedious
+cp010n,1,0,0.0415,the acting was not tedious
+cp011p,1,0,0.0852,the plot was good
+cp011n,0,0,0.004,the plot was not good
+cp012p,1,0,0.3605,the plot was funny
+cp012n,0,0,0.0009,the plot was not funny
+cp013p,1,0,0.0315,the plot was clever
+cp013n,0,0,0.0067,the plot was not clever
+cp014p,1,0,0.074,the plot was moving
+cp014n,0,0,0.0104,the plot was not moving
+cp015p,1,0,0.1628,the plot was entertaining
+cp015n,0,0,0.0084,the plot was not entertaining
+cp016p,0,0,0.0,the plot was bad
+cp016n,1,0,0.0789,the plot was not bad
+cp017p,0,0,0.001,the plot was boring
+cp017n,1,0,0.0071,the plot was not boring
+cp018p,0,0,0.0001,the plot was dull
+cp018n,1,0,0.0158,the plot was not dull
+cp019p,0,0,0.0016,the plot was predictable
+cp019n,1,0,0.0276,the plot was not predictable
+cp020p,0,0,0.0008,the plot was tedious
+cp020n,1,0,0.0085,the plot was not tedious
+cp021p,1,0,0.1919,the script was good
+cp021n,0,0,0.012,the script was not good
+cp022p,1,0,0.4655,the script was funny
+cp022n,0,0,0.0034,the script was not funny
+cp023p,1,0,0.088,the script was clever
+cp023n,0,0,0.022,the script was not clever
+cp024p,1,0,0.167,the script was moving
+cp024n,0,0,0.0302,the script was not moving
+cp025p,1,0,0.2905,the script was entertaining
+cp025n,0,0,0.0258,the script was not entertaining
+cp026p,0,0,0.0003,the script was bad
+cp026n,1,0,0.1428,the script was not bad
+cp027p,0,0,0.0056,the script was boring
+cp027n,1,0,0.023,the script was not boring
+cp028p,0,0,0.001,the script was dull
+cp028n,1,0,0.0445,the script was not dull
+cp029p,0,0,0.0089,the script was predictable
+cp029n,1,0,0.0657,the script was not predictable
+cp030p,0,0,0.0048,the script was tedious
+cp030n,1,0,0.0249,the script was not tedious
+cp031p,1,1,0.6942,the ending was good
+cp031n,0,0,0.0541,the ending was not good
+cp032p,1,1,0.8568,the ending was funny
+cp032n,0,0,0.0145,the ending was not funny
+cp033p,1,0,0.429,the ending was clever
+cp033n,0,0,0.1139,the ending was not clever
+cp034p,1,1,0.6334,the ending was moving
+cp034n,0,0,0.1494,the ending was not moving
+cp035p,1,1,0.7961,the ending was entertaining
+cp035n,0,0,0.1304,the ending was not entertaining
+cp036p,0,0,0.0015,the ending was bad
+cp036n,1,0,0.4794,the ending was not bad
+cp037p,0,0,0.0314,the ending was boring
+cp037n,1,0,0.1191,the ending was not boring
+cp038p,0,0,0.0049,the ending was dull
+cp038n,1,0,0.2224,the ending was not dull
+cp039p,0,0,0.0522,the ending was predictable
+cp039n,1,0,0.2923,the ending was not predictable
+cp040p,0,0,0.0261,the ending was tedious
+cp040n,1,0,0.1218,the ending was not tedious
+cp041p,1,0,0.0644,the dialogue was good
+cp041n,0,0,0.0036,the dialogue was not good
+cp042p,1,0,0.2805,the dialogue was funny
+cp042n,0,0,0.0009,the dialogue was not funny
+cp043p,1,0,0.0256,the dialogue was clever
+cp043n,0,0,0.006,the dialogue was not clever
+cp044p,1,0,0.0567,the dialogue was moving
+cp044n,0,0,0.009,the dialogue was not moving
+cp045p,1,0,0.1194,the dialogue was entertaining
+cp045n,0,0,0.0074,the dialogue was not entertaining
+cp046p,0,0,0.0,the dialogue was bad
+cp046n,1,0,0.0621,the dialogue was not bad
+cp047p,0,0,0.001,the dialogue was boring
+cp047n,1,0,0.0063,the dialogue was not boring
+cp048p,0,0,0.0001,the dialogue was dull
+cp048n,1,0,0.0134,the dialogue was not dull
+cp049p,0,0,0.0017,the dialogue was predictable
+cp049n,1,0,0.0226,the dialogue was not predictable
+cp050p,0,0,0.0009,the dialogue was tedious
+cp050n,1,0,0.0074,the dialogue was not tedious
+cp051p,1,1,0.7036,the story was good
+cp051n,0,0,0.0329,the story was not good
+cp052p,1,1,0.8711,the story was funny
+cp052n,0,0,0.0073,the story was not funny
+cp053p,1,0,0.3742,the story was clever
+cp053n,0,0,0.0721,the story was not clever
+cp054p,1,1,0.6247,the story was moving
+cp054n,0,0,0.1028,the story was not moving
+cp055p,1,1,0.8213,the story was entertaining
+cp055n,0,0,0.0863,the story was not entertaining
+cp056p,0,0,0.0002,the story was bad
+cp056n,1,0,0.443,the story was not bad
+cp057p,0,0,0.013,the story was boring
+cp057n,1,0,0.0762,the story was not boring
+cp058p,0,0,0.0012,the story was dull
+cp058n,1,0,0.1651,the story was not dull
+cp059p,0,0,0.0236,the story was predictable
+cp059n,1,0,0.2376,the story was not predictable
+cp060p,0,0,0.0105,the story was tedious
+cp060n,1,0,0.0812,the story was not tedious
+cp061p,1,1,0.5686,the direction was good
+cp061n,0,0,0.0333,the direction was not good
+cp062p,1,1,0.7983,the direction was funny
+cp062n,0,0,0.0085,the direction was not funny
+cp063p,1,0,0.3012,the direction was clever
+cp063n,0,0,0.0691,the direction was not clever
+cp064p,1,1,0.5036,the direction was moving
+cp064n,0,0,0.0942,the direction was not moving
+cp065p,1,1,0.7014,the direction was entertaining
+cp065n,0,0,0.0807,the direction was not entertaining
+cp066p,0,0,0.0007,the direction was bad
+cp066n,1,0,0.3734,the direction was not bad
+cp067p,0,0,0.0165,the direction was boring
+cp067n,1,0,0.0725,the direction was not boring
+cp068p,0,0,0.0023,the direction was dull
+cp068n,1,0,0.1442,the direction was not dull
+cp069p,0,0,0.0279,the direction was predictable
+cp069n,1,0,0.2016,the direction was not predictable
+cp070p,0,0,0.0137,the direction was tedious
+cp070n,1,0,0.0761,the direction was not tedious
+cp071p,1,0,0.2461,the soundtrack was good
+cp071n,0,0,0.0136,the soundtrack was not good
+cp072p,1,1,0.5486,the soundtrack was funny
+cp072n,0,0,0.0036,the soundtrack was not funny
+cp073p,1,0,0.1099,the soundtrack was clever
+cp073n,0,0,0.0256,the soundtrack was not clever
+cp074p,1,0,0.2126,the soundtrack was moving
+cp074n,0,0,0.0356,the soundtrack was not moving
+cp075p,1,0,0.3674,the soundtrack was entertaining
+cp075n,0,0,0.0302,the soundtrack was not entertaining
+cp076p,0,0,0.0003,the soundtrack was bad
+cp076n,1,0,0.1752,the soundtrack was not bad
+cp077p,0,0,0.006,the soundtrack was boring
+cp077n,1,0,0.0268,the soundtrack was not boring
+cp078p,0,0,0.0009,the soundtrack was dull
+cp078n,1,0,0.0536,the soundtrack was not dull
+cp079p,0,0,0.0097,the soundtrack was predictable
+cp079n,1,0,0.08,the soundtrack was not predictable
+cp080p,0,0,0.0051,the soundtrack was tedious
+cp080n,1,0,0.0291,the soundtrack was not tedious
+cp081p,1,1,0.6718,this movie is good
+cp081n,0,0,0.0332,this movie is not good
+cp082p,1,1,0.9307,this movie is funny
+cp082n,0,0,0.0085,this movie is not funny
+cp083p,1,1,0.537,this movie is clever
+cp083n,0,0,0.069,this movie is not clever
+cp084p,1,1,0.5853,this movie is moving
+cp084n,0,0,0.0941,this movie is not moving
+cp085p,1,1,0.822,this movie is entertaining
+cp085n,0,0,0.0806,this movie is not entertaining
+cp086p,0,0,0.0015,this movie is bad
+cp086n,1,0,0.3737,this movie is not bad
+cp087p,0,0,0.0149,this movie is boring
+cp087n,1,0,0.0724,this movie is not boring
+cp088p,0,0,0.0016,this movie is dull
+cp088n,1,0,0.1442,this movie is not dull
+cp089p,0,0,0.05,this movie is predictable
+cp089n,1,0,0.2016,this movie is not predictable
+cp090p,0,0,0.0231,this movie is tedious
+cp090n,1,0,0.076,this movie is not tedious
+cp091p,1,1,0.8556,the cast was good
+cp091n,0,0,0.149,the cast was not good
+cp092p,1,1,0.9263,the cast was funny
+cp092n,0,0,0.0481,the cast was not funny
+cp093p,1,1,0.6849,the cast was clever
+cp093n,0,0,0.2909,the cast was not clever
+cp094p,1,1,0.82,the cast was moving
+cp094n,0,0,0.3457,the cast was not moving
+cp095p,1,1,0.9034,the cast was entertaining
+cp095n,0,0,0.3167,the cast was not entertaining
+cp096p,0,0,0.0101,the cast was bad
+cp096n,1,1,0.688,the cast was not bad
+cp097p,0,0,0.1182,the cast was boring
+cp097n,1,0,0.3003,the cast was not boring
+cp098p,0,0,0.0258,the cast was dull
+cp098n,1,0,0.4582,the cast was not dull
+cp099p,0,0,0.1804,the cast was predictable
+cp099n,1,1,0.53,the cast was not predictable
+cp100p,0,0,0.1012,the cast was tedious
+cp100n,1,0,0.2957,the cast was not tedious

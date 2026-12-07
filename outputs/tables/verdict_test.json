@@ -1,0 +1,7 @@
+{
+  "gain_on_negated_meets_target": false,
+  "gain_interval_above_zero": false,
+  "no_large_drop_overall": true,
+  "criterion_met": false,
+  "primary_comparison": "bi_neg vs bi"
+}

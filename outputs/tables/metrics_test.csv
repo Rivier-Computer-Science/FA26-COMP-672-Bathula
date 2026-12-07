@@ -1,0 +1,17 @@
+subset,model,n,macro_f1,accuracy
+all,uni,1821,82.08,82.1
+all,bi,1821,80.3,80.34
+all,uni_neg,1821,82.92,82.92
+all,bi_neg,1821,82.28,82.32
+negated,uni,373,74.29,76.41
+negated,bi,373,77.21,79.09
+negated,uni_neg,373,76.04,78.02
+negated,bi_neg,373,79.67,81.5
+plain,uni,1448,83.36,83.56
+plain,bi,1448,80.32,80.66
+plain,uni_neg,1448,84.05,84.19
+plain,bi_neg,1448,82.19,82.53
+contrast,uni,200,48.11,56.0
+contrast,bi,200,47.45,56.5
+contrast,uni_neg,200,60.84,65.5
+contrast,bi_neg,200,57.89,63.5
