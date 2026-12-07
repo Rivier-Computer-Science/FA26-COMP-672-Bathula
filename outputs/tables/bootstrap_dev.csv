@@ -1,0 +1,13 @@
+subset,model,versus,n,model_f1,versus_f1,delta,ci_low,ci_high
+all,bi_neg,bi,872,82.06,79.96,2.1,0.51,3.63
+all,uni_neg,bi,872,81.52,79.96,1.55,-0.64,3.75
+all,uni_neg,uni,872,81.52,79.44,2.08,0.58,3.69
+all,bi,uni,872,79.96,79.44,0.52,-1.47,2.42
+negated,bi_neg,bi,199,76.71,75.05,1.66,-2.98,6.34
+negated,uni_neg,bi,199,75.44,75.05,0.39,-4.58,5.83
+negated,uni_neg,uni,199,75.44,72.49,2.95,-1.65,7.88
+negated,bi,uni,199,75.05,72.49,2.55,-1.71,6.9
+plain,bi_neg,bi,673,82.64,80.69,1.95,0.23,3.74
+plain,uni_neg,bi,673,82.48,80.69,1.8,-0.6,4.45
+plain,uni_neg,uni,673,82.48,80.66,1.83,0.39,3.39
+plain,bi,uni,673,80.69,80.66,0.03,-2.38,2.27

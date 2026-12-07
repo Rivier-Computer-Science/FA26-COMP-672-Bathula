@@ -1,0 +1,5 @@
+model,pairs_fully_right,pairs_flipped,negated_sentences_right
+uni,12.0,12.0,45.0
+bi,13.0,13.0,48.0
+uni_neg,31.0,31.0,54.0
+bi_neg,27.0,27.0,52.0
