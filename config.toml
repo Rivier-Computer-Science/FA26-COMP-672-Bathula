@@ -1,0 +1,52 @@
+# Negation-aware sentiment classification: every experiment setting in one place.
+# Read with Python's built-in tomllib (Python 3.11+).
+
+seed = 42
+
+[source]
+# SST-2 sentence-level splits (Socher et al., 2013), pinned to one commit of this copy.
+repo = "https://raw.githubusercontent.com/clairett/pytorch-sentiment-classification"
+commit = "457ffd83de90a9d6d472d8ffc31bbffe40a8b236"
+files = ["train", "dev", "test"]
+
+[negation]
+cues = ["not", "no", "never", "n't", "nothing", "nobody", "none", "neither", "nor", "without", "nowhere", "cannot"]
+boundaries = [".", ",", ";", ":", "!", "?", "--", "(", ")"]
+# Scope rules compared on dev: "clause" = until the next boundary token, "window3" = next 3 tokens.
+scope_rules = ["clause", "window3"]
+
+# The four feature sets. Only n-gram order and negation marking vary.
+[models.uni]
+ngrams = [1, 1]
+mark_negation = false
+[models.bi]
+ngrams = [1, 2]
+mark_negation = false
+[models.uni_neg]
+ngrams = [1, 1]
+mark_negation = true
+[models.bi_neg]
+ngrams = [1, 2]
+mark_negation = true
+
+[training]
+C_values = [0.3, 1, 3, 10, 30]
+max_iter = 3000
+sublinear_tf = true
+
+[evaluation]
+resamples = 1000
+# Pre-registered test: does marking add to a model that already has bigrams?
+primary = ["bi_neg", "bi"]
+pairs = [["bi_neg", "bi"], ["uni_neg", "bi"], ["uni_neg", "uni"], ["bi", "uni"]]
+target_gain = 3.0        # macro-F1 points on negated test sentences
+allowed_drop = 1.0       # macro-F1 points on all test sentences
+
+[analysis]
+probe_words = ["good", "great", "funny", "best", "worth", "interesting", "bad", "boring", "dull", "worst", "enough", "work"]
+examples_per_group = 5
+
+[demo]
+model = "bi_neg"
+uncertain_below = 0.60   # confidence threshold, set by hand
+max_chars = 1000

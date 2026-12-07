@@ -1,0 +1,10 @@
+[project]
+name = "negsent"
+version = "1.0.0"
+description = "Negation-aware sentiment classification on SST-2 (COMP-672 final project)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "negsent"]
+addopts = "--doctest-modules -q"
+pythonpath = ["."]
